@@ -55,8 +55,6 @@ void setup() {
         NUM_LEDS
     );
 
-    FastLED.setBrightness(BRIGHTNESS);
-
     FastLED.setMaxPowerInVoltsAndMilliamps(
         5,
         1700
